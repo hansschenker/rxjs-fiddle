@@ -1,0 +1,18 @@
+{
+  "name": "rxjs-fiddle",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "example": "tsx examples/01-basic-workflow/index.ts"
+  },
+  "dependencies": {
+    "rxjs": "7.8.2"
+  },
+  "devDependencies": {
+    "typescript": "5.8.3",
+    "vitest": "3.2.4",
+    "tsx": "4.19.4"
+  }
+}
