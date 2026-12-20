@@ -1,0 +1,3 @@
+# FID-03 — Event algebra
+Use discriminated unions, unknown payloads at the heterogeneous boundary, generic tap operator preserving T, explicit stage labels, subscription IDs and monotonic sequence numbers. Sequence is order, not elapsed time. A stage label is not a globally unique Observable identity; FID-04 will refine identity. Observed unsubscribe means tap's unsubscribe hook, not a proven causal explanation. Finalize is a hook observation, not proof all upstream resources are released.
+The finite example verifies expected values and early cancellation, with tests for independent subscriptions and errors. Tests are authored but execution status must be recorded separately. No semantic inference yet.
