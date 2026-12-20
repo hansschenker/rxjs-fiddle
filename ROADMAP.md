@@ -59,3 +59,7 @@ First session: FID-01, FID-02, FID-03. Subsequent sessions: FID-04â€“06, FID-07â
 ## Attribution
 
 Roadmap prepared in collaboration with Hans Schenker and OpenAI ChatGPT (GPT-6.2), December 2026. Historical inspiration: RxFiddle by Herman Banken, Erik Meijer and Georgios Gousios (ICSE 2018).
+
+## Session 01 status
+
+FID-01: initial architecture and MIT licence review committed; deeper visualization source review pending. FID-02: explicit tap/defer baseline committed; runtime verification pending. FID-03: event algebra, runnable example and tests committed; typecheck and test execution pending. Scope: RxJS 7.8.2 and TypeScript only, no JVM. Run npm install, npm run typecheck, npm test, npm run example. Do not mark milestones complete until verification succeeds. Stop before FID-04.
